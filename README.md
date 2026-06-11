@@ -3,6 +3,12 @@
 Dos comandos que convierten a Claude en su propio ingeniero de prompts — y que
 **aprenden de sus fallos** con versionado y aprobación humana.
 
+> Inspirado en la tendencia de *meta-prompting* (DSPy, TextGrad, prompt
+> optimizers), pero con una apuesta distinta: **humano en el bucle, cero
+> código y trazabilidad total**. Sin frameworks, sin datasets, sin métricas
+> sintéticas — markdown puro que aprende de fallos reales, y un núcleo
+> inmutable que el sistema no puede mutarse sin firma humana.
+
 ## ¿Qué hace?
 
 - **/prompt [tarea]** — Convierte una tarea en bruto en el mejor prompt posible:
